@@ -1,0 +1,4 @@
+﻿images_brutes/
+resultats/generations/
+loras/*
+!loras/grille_r16_s800/

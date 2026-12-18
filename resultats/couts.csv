@@ -1,0 +1,11 @@
+nom,rang,etapes,params_lora,temps_entrainement_s,vram_pic_Go,taille_Mo,dossier
+simple,8,400,1594368,174.9,3.98,6.41,/content/drive/MyDrive/projet5_lora/loras/simple_r8_s400
+grille,4,200,797184,88.1,3.96,3.23,/content/drive/MyDrive/projet5_lora/loras/grille_r4_s200
+grille,4,400,797184,176.1,3.96,3.23,/content/drive/MyDrive/projet5_lora/loras/grille_r4_s400
+grille,4,800,797184,351.2,3.96,3.23,/content/drive/MyDrive/projet5_lora/loras/grille_r4_s800
+grille,16,200,3188736,87.0,3.99,12.79,/content/drive/MyDrive/projet5_lora/loras/grille_r16_s200
+grille,16,400,3188736,174.9,3.99,12.79,/content/drive/MyDrive/projet5_lora/loras/grille_r16_s400
+grille,16,800,3188736,348.5,3.99,12.79,/content/drive/MyDrive/projet5_lora/loras/grille_r16_s800
+grille,32,200,6377472,86.6,4.03,25.55,/content/drive/MyDrive/projet5_lora/loras/grille_r32_s200
+grille,32,400,6377472,174.2,4.03,25.55,/content/drive/MyDrive/projet5_lora/loras/grille_r32_s400
+grille,32,800,6377472,349.6,4.03,25.55,/content/drive/MyDrive/projet5_lora/loras/grille_r32_s800
